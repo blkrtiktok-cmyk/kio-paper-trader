@@ -1,0 +1,15 @@
+{
+  "mode": "PAPER_ONLY",
+  "initial": 1000,
+  "cash": 1000,
+  "positions": {},
+  "prices": {},
+  "lastCandle": {},
+  "trades": [],
+  "daily": {
+    "day": "",
+    "equityStart": 1000
+  },
+  "cycles": 0,
+  "lastRun": null
+}
