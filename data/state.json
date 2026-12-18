@@ -1,15 +1,21 @@
 {
   "mode": "PAPER_ONLY",
   "initial": 1000,
-  "cash": 1016.43948319,
-  "positions": {},
+  "cash": 813.15158655,
+  "positions": {
+    "BTC/USD": {
+      "entry": 45814.2685,
+      "qty": 0.004423946157010007,
+      "cost": 203.287896638
+    }
+  },
   "prices": {
-    "BTC/USD": 44461.9,
-    "ETH/USD": 1437.95
+    "BTC/USD": 45768.5,
+    "ETH/USD": 1499.34
   },
   "lastCandle": {
-    "BTC/USD": 1797591600,
-    "ETH/USD": 1797591600
+    "BTC/USD": 1797613200,
+    "ETH/USD": 1797613200
   },
   "trades": [
     {
@@ -28,12 +34,20 @@
       "pnl": 16.43948318869778,
       "reason": "TAKE_PROFIT",
       "time": 1796828400
+    },
+    {
+      "side": "BUY",
+      "name": "BTC/USD",
+      "price": 45814.2685,
+      "usd": 203.287896638,
+      "reason": "EMA",
+      "time": 1797613200
     }
   ],
   "daily": {
     "day": "2026-12-18",
     "equityStart": 1016.43948319
   },
-  "cycles": 49,
-  "lastRun": "2026-12-18T12:38:02.365Z"
+  "cycles": 50,
+  "lastRun": "2026-12-18T18:05:48.562Z"
 }
