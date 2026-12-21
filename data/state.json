@@ -4,12 +4,12 @@
   "cash": 1017.5079256,
   "positions": {},
   "prices": {
-    "BTC/USD": 45545.8,
-    "ETH/USD": 1499.93
+    "BTC/USD": 44825.2,
+    "ETH/USD": 1475.76
   },
   "lastCandle": {
-    "BTC/USD": 1797836400,
-    "ETH/USD": 1797836400
+    "BTC/USD": 1797872400,
+    "ETH/USD": 1797872400
   },
   "trades": [
     {
@@ -51,6 +51,6 @@
     "day": "2026-12-21",
     "equityStart": 1017.5079256
   },
-  "cycles": 63,
-  "lastRun": "2026-12-21T08:50:10.553Z"
+  "cycles": 64,
+  "lastRun": "2026-12-21T18:54:10.279Z"
 }
